@@ -1,0 +1,23 @@
+<Solution>
+  <Project Path="../../Day5/Day5 Part2/06-Day5 Part2.csproj" Id="85be91a2-b5e0-4779-a5fa-60d60e34b48f" />
+  <Project Path="05-Day 4/05-Day 4.csproj" Id="4bdce045-bb7f-4e34-b75e-82e73c427341" />
+  <Project Path="05-Day 5/05-Day 5.csproj" Id="684bf26a-d846-4ee2-8b67-e92748e0fe16" />
+  <Project Path="13-Day 9/14-Day 9.csproj" Id="6187083b-8eb9-4dcc-9b95-c1893e9c6d4d" />
+  <Project Path="15-Day9/15-Day9 part2 &amp; Part3.csproj" Id="0062efb1-a07e-4602-9f7c-310313633a69" />
+  <Project Path="16-Day 10/16-Day 10.csproj" Id="c22d461a-59a0-4cd6-9df1-35dfce69a384" />
+  <Project Path="17-Day10-Part2/17-Day10-Part2.csproj" Id="dd76791e-9b05-4b14-b3be-4f6967fb5f02" />
+  <Project Path="Day 2 Problems/00-Day 2 Problems.csproj" Id="452cc8e5-4a02-4ea6-8752-dc2a4840311f" />
+  <Project Path="Day 3 Part2 (JaggedArray)/03-Day 3 Part2 (JaggedArray).csproj" Id="c080eb0d-5efd-4a25-b79e-cbbb146855dc" />
+  <Project Path="Day 7 Part 3/11-Day 7 Part 3.csproj" Id="3dec63be-f293-442b-92bb-bea0a9de2727" />
+  <Project Path="Day 8 _Part2/13-Day 8 _Part2.csproj" Id="c8cc9636-c748-4b9f-b81b-346bb9c2094e" />
+  <Project Path="Day11- Win Form/Day11- Win Form.csproj" Id="1d2f40d3-ac79-4989-9044-6f5d0b613aa2" />
+  <Project Path="Day3 Part1 Optimization Using AI/02-Day3 Part1 Optimization Using AI.csproj" Id="3b7fe998-5cf4-4a66-9372-e9d8294d2820" />
+  <Project Path="Day3 Problems _ 2DArrays/01-Day 03 — Part 1.csproj" Id="33ba7f6d-91e7-4f33-934e-6b58693db2c7" />
+  <Project Path="Day6/07-Day6.csproj" Id="1f56ad56-4752-446f-b397-1d1ebc464ddb" />
+  <Project Path="Day6_Part2/08-Day6_Part2.csproj" Id="2cf560f0-9708-4f58-89e1-b5a090289ea0" />
+  <Project Path="Day7 Part2/10-Day7 Part2.csproj" Id="abdcb666-6873-40c0-84e0-42f0fe6edcd0" />
+  <Project Path="Day7/09-Day7.csproj" Id="7489b5da-72fb-4687-8034-3e880bef3207" />
+  <Project Path="Day8/12-Day 8.csproj" Id="c7665432-ad72-4402-8acf-33637390f187" />
+  <Project Path="Day_3_Part2__Optimizatin/04-Day_3_Part2__Optimizatin.csproj" Id="d1c97709-58bb-40dc-8f27-a20f5698b63d" />
+  <Project Path="TryAndLearn/TryAndLearn.csproj" Id="beb906ae-801f-47b8-98d0-488c2edf39cc" />
+</Solution>
